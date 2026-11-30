@@ -4,246 +4,6 @@
   "retention_days": 60,
   "snapshots": [
     {
-      "checked_at": "2026-09-30T19:32:28+00:00",
-      "usd_cny": 6.7045,
-      "products": [
-        {
-          "face_value_usd": 2,
-          "list_price_cny": 14.77,
-          "price_cny": 14.33,
-          "cny_per_usd_value": 7.165
-        },
-        {
-          "face_value_usd": 3,
-          "list_price_cny": 22.12,
-          "price_cny": 21.46,
-          "cny_per_usd_value": 7.1533
-        },
-        {
-          "face_value_usd": 4,
-          "list_price_cny": 29.47,
-          "price_cny": 28.59,
-          "cny_per_usd_value": 7.1475
-        },
-        {
-          "face_value_usd": 5,
-          "list_price_cny": 36.16,
-          "price_cny": 35.08,
-          "cny_per_usd_value": 7.016
-        },
-        {
-          "face_value_usd": 10,
-          "list_price_cny": 72.26,
-          "price_cny": 70.09,
-          "cny_per_usd_value": 7.009
-        },
-        {
-          "face_value_usd": 15,
-          "list_price_cny": 108.36,
-          "price_cny": 105.11,
-          "cny_per_usd_value": 7.0073
-        },
-        {
-          "face_value_usd": 20,
-          "list_price_cny": 144.46,
-          "price_cny": 140.13,
-          "cny_per_usd_value": 7.0065
-        },
-        {
-          "face_value_usd": 25,
-          "list_price_cny": 179.81,
-          "price_cny": 174.42,
-          "cny_per_usd_value": 6.9768
-        },
-        {
-          "face_value_usd": 30,
-          "list_price_cny": 214.69,
-          "price_cny": 208.25,
-          "cny_per_usd_value": 6.9417
-        },
-        {
-          "face_value_usd": 40,
-          "list_price_cny": 286.27,
-          "price_cny": 277.68,
-          "cny_per_usd_value": 6.942
-        },
-        {
-          "face_value_usd": 50,
-          "list_price_cny": 357.86,
-          "price_cny": 347.12,
-          "cny_per_usd_value": 6.9424
-        },
-        {
-          "face_value_usd": 60,
-          "list_price_cny": 429.37,
-          "price_cny": 416.49,
-          "cny_per_usd_value": 6.9415
-        },
-        {
-          "face_value_usd": 100,
-          "list_price_cny": 715.65,
-          "price_cny": 694.18,
-          "cny_per_usd_value": 6.9418
-        },
-        {
-          "face_value_usd": 150,
-          "list_price_cny": 1066.66,
-          "price_cny": 1034.66,
-          "cny_per_usd_value": 6.8977
-        },
-        {
-          "face_value_usd": 200,
-          "list_price_cny": 1422.22,
-          "price_cny": 1379.55,
-          "cny_per_usd_value": 6.8977
-        },
-        {
-          "face_value_usd": 250,
-          "list_price_cny": 1777.77,
-          "price_cny": 1724.44,
-          "cny_per_usd_value": 6.8978
-        },
-        {
-          "face_value_usd": 300,
-          "list_price_cny": 2133.33,
-          "price_cny": 2069.33,
-          "cny_per_usd_value": 6.8978
-        },
-        {
-          "face_value_usd": 400,
-          "list_price_cny": 2844.44,
-          "price_cny": 2759.11,
-          "cny_per_usd_value": 6.8978
-        },
-        {
-          "face_value_usd": 500,
-          "list_price_cny": 3555.55,
-          "price_cny": 3448.88,
-          "cny_per_usd_value": 6.8978
-        }
-      ]
-    },
-    {
-      "checked_at": "2026-09-30T23:22:43+00:00",
-      "usd_cny": 6.7045,
-      "products": [
-        {
-          "face_value_usd": 2,
-          "list_price_cny": 14.77,
-          "price_cny": 14.33,
-          "cny_per_usd_value": 7.165
-        },
-        {
-          "face_value_usd": 3,
-          "list_price_cny": 22.12,
-          "price_cny": 21.46,
-          "cny_per_usd_value": 7.1533
-        },
-        {
-          "face_value_usd": 4,
-          "list_price_cny": 29.47,
-          "price_cny": 28.59,
-          "cny_per_usd_value": 7.1475
-        },
-        {
-          "face_value_usd": 5,
-          "list_price_cny": 36.16,
-          "price_cny": 35.08,
-          "cny_per_usd_value": 7.016
-        },
-        {
-          "face_value_usd": 10,
-          "list_price_cny": 72.26,
-          "price_cny": 70.09,
-          "cny_per_usd_value": 7.009
-        },
-        {
-          "face_value_usd": 15,
-          "list_price_cny": 108.35,
-          "price_cny": 105.1,
-          "cny_per_usd_value": 7.0067
-        },
-        {
-          "face_value_usd": 20,
-          "list_price_cny": 144.45,
-          "price_cny": 140.12,
-          "cny_per_usd_value": 7.006
-        },
-        {
-          "face_value_usd": 25,
-          "list_price_cny": 179.8,
-          "price_cny": 174.41,
-          "cny_per_usd_value": 6.9764
-        },
-        {
-          "face_value_usd": 30,
-          "list_price_cny": 214.67,
-          "price_cny": 208.23,
-          "cny_per_usd_value": 6.941
-        },
-        {
-          "face_value_usd": 40,
-          "list_price_cny": 286.26,
-          "price_cny": 277.67,
-          "cny_per_usd_value": 6.9418
-        },
-        {
-          "face_value_usd": 50,
-          "list_price_cny": 357.84,
-          "price_cny": 347.1,
-          "cny_per_usd_value": 6.942
-        },
-        {
-          "face_value_usd": 60,
-          "list_price_cny": 429.35,
-          "price_cny": 416.47,
-          "cny_per_usd_value": 6.9412
-        },
-        {
-          "face_value_usd": 100,
-          "list_price_cny": 715.61,
-          "price_cny": 694.14,
-          "cny_per_usd_value": 6.9414
-        },
-        {
-          "face_value_usd": 150,
-          "list_price_cny": 1066.6,
-          "price_cny": 1034.6,
-          "cny_per_usd_value": 6.8973
-        },
-        {
-          "face_value_usd": 200,
-          "list_price_cny": 1422.14,
-          "price_cny": 1379.48,
-          "cny_per_usd_value": 6.8974
-        },
-        {
-          "face_value_usd": 250,
-          "list_price_cny": 1777.67,
-          "price_cny": 1724.34,
-          "cny_per_usd_value": 6.8974
-        },
-        {
-          "face_value_usd": 300,
-          "list_price_cny": 2133.21,
-          "price_cny": 2069.21,
-          "cny_per_usd_value": 6.8974
-        },
-        {
-          "face_value_usd": 400,
-          "list_price_cny": 2844.27,
-          "price_cny": 2758.94,
-          "cny_per_usd_value": 6.8974
-        },
-        {
-          "face_value_usd": 500,
-          "list_price_cny": 3555.34,
-          "price_cny": 3448.68,
-          "cny_per_usd_value": 6.8974
-        }
-      ]
-    },
-    {
       "checked_at": "2026-10-01T02:16:19+00:00",
       "usd_cny": 6.7045,
       "products": [
@@ -31680,6 +31440,126 @@
           "list_price_cny": 3528.49,
           "price_cny": 3422.64,
           "cny_per_usd_value": 6.8453
+        }
+      ]
+    },
+    {
+      "checked_at": "2026-11-30T00:36:05+00:00",
+      "usd_cny": 6.6544,
+      "products": [
+        {
+          "face_value_usd": 2,
+          "list_price_cny": 14.33,
+          "price_cny": 13.9,
+          "cny_per_usd_value": 6.95
+        },
+        {
+          "face_value_usd": 3,
+          "list_price_cny": 21.5,
+          "price_cny": 20.86,
+          "cny_per_usd_value": 6.9533
+        },
+        {
+          "face_value_usd": 4,
+          "list_price_cny": 28.66,
+          "price_cny": 27.8,
+          "cny_per_usd_value": 6.95
+        },
+        {
+          "face_value_usd": 5,
+          "list_price_cny": 35.59,
+          "price_cny": 34.52,
+          "cny_per_usd_value": 6.904
+        },
+        {
+          "face_value_usd": 10,
+          "list_price_cny": 71.1,
+          "price_cny": 68.97,
+          "cny_per_usd_value": 6.897
+        },
+        {
+          "face_value_usd": 15,
+          "list_price_cny": 106.69,
+          "price_cny": 103.49,
+          "cny_per_usd_value": 6.8993
+        },
+        {
+          "face_value_usd": 20,
+          "list_price_cny": 142.21,
+          "price_cny": 137.94,
+          "cny_per_usd_value": 6.897
+        },
+        {
+          "face_value_usd": 25,
+          "list_price_cny": 177.73,
+          "price_cny": 172.4,
+          "cny_per_usd_value": 6.896
+        },
+        {
+          "face_value_usd": 30,
+          "list_price_cny": 213.25,
+          "price_cny": 206.85,
+          "cny_per_usd_value": 6.895
+        },
+        {
+          "face_value_usd": 40,
+          "list_price_cny": 284.35,
+          "price_cny": 275.82,
+          "cny_per_usd_value": 6.8955
+        },
+        {
+          "face_value_usd": 50,
+          "list_price_cny": 355.46,
+          "price_cny": 344.8,
+          "cny_per_usd_value": 6.896
+        },
+        {
+          "face_value_usd": 60,
+          "list_price_cny": 426.49,
+          "price_cny": 413.7,
+          "cny_per_usd_value": 6.895
+        },
+        {
+          "face_value_usd": 100,
+          "list_price_cny": 710.84,
+          "price_cny": 689.51,
+          "cny_per_usd_value": 6.8951
+        },
+        {
+          "face_value_usd": 150,
+          "list_price_cny": 1059.51,
+          "price_cny": 1027.72,
+          "cny_per_usd_value": 6.8515
+        },
+        {
+          "face_value_usd": 200,
+          "list_price_cny": 1412.67,
+          "price_cny": 1370.29,
+          "cny_per_usd_value": 6.8514
+        },
+        {
+          "face_value_usd": 250,
+          "list_price_cny": 1765.84,
+          "price_cny": 1712.86,
+          "cny_per_usd_value": 6.8514
+        },
+        {
+          "face_value_usd": 300,
+          "list_price_cny": 2119.01,
+          "price_cny": 2055.44,
+          "cny_per_usd_value": 6.8515
+        },
+        {
+          "face_value_usd": 400,
+          "list_price_cny": 2825.35,
+          "price_cny": 2740.59,
+          "cny_per_usd_value": 6.8515
+        },
+        {
+          "face_value_usd": 500,
+          "list_price_cny": 3531.68,
+          "price_cny": 3425.73,
+          "cny_per_usd_value": 6.8515
         }
       ]
     }

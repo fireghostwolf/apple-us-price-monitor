@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-11-29T18:26:23+00:00",
+  "checked_at": "2026-11-30T00:36:05+00:00",
   "source": {
     "name": "SEAGM",
     "url": "https://www.seagm.com/zh-cn/itunes-gift-card-united-states",
@@ -20,136 +20,136 @@
   "products": [
     {
       "face_value_usd": 2,
-      "list_price_cny": 14.32,
-      "price_cny": 13.89,
+      "list_price_cny": 14.33,
+      "price_cny": 13.9,
       "product_name": "iTunes Gift Card 2 USD US",
-      "cny_per_usd_value": 6.945
+      "cny_per_usd_value": 6.95
     },
     {
       "face_value_usd": 3,
-      "list_price_cny": 21.48,
-      "price_cny": 20.84,
+      "list_price_cny": 21.5,
+      "price_cny": 20.86,
       "product_name": "iTunes Gift Card 3 USD US",
-      "cny_per_usd_value": 6.9467
+      "cny_per_usd_value": 6.9533
     },
     {
       "face_value_usd": 4,
-      "list_price_cny": 28.64,
-      "price_cny": 27.78,
+      "list_price_cny": 28.66,
+      "price_cny": 27.8,
       "product_name": "iTunes Gift Card 4 USD US",
-      "cny_per_usd_value": 6.945
+      "cny_per_usd_value": 6.95
     },
     {
       "face_value_usd": 5,
-      "list_price_cny": 35.55,
-      "price_cny": 34.48,
+      "list_price_cny": 35.59,
+      "price_cny": 34.52,
       "product_name": "iTunes Gift Card 5 USD US",
-      "cny_per_usd_value": 6.896
+      "cny_per_usd_value": 6.904
     },
     {
       "face_value_usd": 10,
-      "list_price_cny": 71.04,
-      "price_cny": 68.91,
+      "list_price_cny": 71.1,
+      "price_cny": 68.97,
       "product_name": "iTunes Gift Card 10 USD US",
-      "cny_per_usd_value": 6.891
+      "cny_per_usd_value": 6.897
     },
     {
       "face_value_usd": 15,
-      "list_price_cny": 106.59,
-      "price_cny": 103.39,
+      "list_price_cny": 106.69,
+      "price_cny": 103.49,
       "product_name": "iTunes Gift Card 15 USD US",
-      "cny_per_usd_value": 6.8927
+      "cny_per_usd_value": 6.8993
     },
     {
       "face_value_usd": 20,
-      "list_price_cny": 142.08,
-      "price_cny": 137.82,
+      "list_price_cny": 142.21,
+      "price_cny": 137.94,
       "product_name": "iTunes Gift Card 20 USD US",
-      "cny_per_usd_value": 6.891
+      "cny_per_usd_value": 6.897
     },
     {
       "face_value_usd": 25,
-      "list_price_cny": 177.57,
-      "price_cny": 172.24,
+      "list_price_cny": 177.73,
+      "price_cny": 172.4,
       "product_name": "iTunes Gift Card 25 USD US",
-      "cny_per_usd_value": 6.8896
+      "cny_per_usd_value": 6.896
     },
     {
       "face_value_usd": 30,
-      "list_price_cny": 213.05,
-      "price_cny": 206.66,
+      "list_price_cny": 213.25,
+      "price_cny": 206.85,
       "product_name": "iTunes Gift Card 30 USD US",
-      "cny_per_usd_value": 6.8887
+      "cny_per_usd_value": 6.895
     },
     {
       "face_value_usd": 40,
-      "list_price_cny": 284.09,
-      "price_cny": 275.57,
+      "list_price_cny": 284.35,
+      "price_cny": 275.82,
       "product_name": "iTunes Gift Card 40 USD US",
-      "cny_per_usd_value": 6.8892
+      "cny_per_usd_value": 6.8955
     },
     {
       "face_value_usd": 50,
-      "list_price_cny": 355.13,
-      "price_cny": 344.48,
+      "list_price_cny": 355.46,
+      "price_cny": 344.8,
       "product_name": "iTunes Gift Card 50 USD US",
-      "cny_per_usd_value": 6.8896
+      "cny_per_usd_value": 6.896
     },
     {
       "face_value_usd": 60,
-      "list_price_cny": 426.11,
-      "price_cny": 413.33,
+      "list_price_cny": 426.49,
+      "price_cny": 413.7,
       "product_name": "iTunes Gift Card 60 USD US",
-      "cny_per_usd_value": 6.8888
+      "cny_per_usd_value": 6.895
     },
     {
       "face_value_usd": 100,
-      "list_price_cny": 710.2,
-      "price_cny": 688.89,
+      "list_price_cny": 710.84,
+      "price_cny": 689.51,
       "product_name": "iTunes Gift Card 100 USD US",
-      "cny_per_usd_value": 6.8889
+      "cny_per_usd_value": 6.8951
     },
     {
       "face_value_usd": 150,
-      "list_price_cny": 1058.55,
-      "price_cny": 1026.79,
+      "list_price_cny": 1059.51,
+      "price_cny": 1027.72,
       "product_name": "iTunes Gift Card 150 USD US",
-      "cny_per_usd_value": 6.8453
+      "cny_per_usd_value": 6.8515
     },
     {
       "face_value_usd": 200,
-      "list_price_cny": 1411.4,
-      "price_cny": 1369.06,
+      "list_price_cny": 1412.67,
+      "price_cny": 1370.29,
       "product_name": "iTunes Gift Card 200 USD US",
-      "cny_per_usd_value": 6.8453
+      "cny_per_usd_value": 6.8514
     },
     {
       "face_value_usd": 250,
-      "list_price_cny": 1764.25,
-      "price_cny": 1711.32,
+      "list_price_cny": 1765.84,
+      "price_cny": 1712.86,
       "product_name": "iTunes Gift Card 250 USD US",
-      "cny_per_usd_value": 6.8453
+      "cny_per_usd_value": 6.8514
     },
     {
       "face_value_usd": 300,
-      "list_price_cny": 2117.09,
-      "price_cny": 2053.58,
+      "list_price_cny": 2119.01,
+      "price_cny": 2055.44,
       "product_name": "iTunes Gift Card 300 USD US",
-      "cny_per_usd_value": 6.8453
+      "cny_per_usd_value": 6.8515
     },
     {
       "face_value_usd": 400,
-      "list_price_cny": 2822.79,
-      "price_cny": 2738.11,
+      "list_price_cny": 2825.35,
+      "price_cny": 2740.59,
       "product_name": "iTunes Gift Card 400 USD US",
-      "cny_per_usd_value": 6.8453
+      "cny_per_usd_value": 6.8515
     },
     {
       "face_value_usd": 500,
-      "list_price_cny": 3528.49,
-      "price_cny": 3422.64,
+      "list_price_cny": 3531.68,
+      "price_cny": 3425.73,
       "product_name": "iTunes Gift Card 500 USD US",
-      "cny_per_usd_value": 6.8453
+      "cny_per_usd_value": 6.8515
     }
   ]
 }
